@@ -1,4 +1,4 @@
-a = 80
+a = 70
 b = 20
 sum = a + b
 print("Sum is:", sum)
